@@ -93,7 +93,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <div class="back-link">
             <a href="index.php">← Вернуться к форме</a>
-            <a href="view.php">📊 Просмотреть сохранённые анкеты</a>
         </div>
 
         <p class="auth-hint">Нет аккаунта?<br>Заполните форму на главной странице — логин и пароль будут сгенерированы автоматически.</p>
