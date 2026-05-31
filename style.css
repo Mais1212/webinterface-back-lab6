@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -7,9 +6,9 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #121212;
-    background-image: radial-gradient(circle at 15% 30%, #1e272e 0%, #0a0c10 100%);
-    color: #d4d4d4;
+    background: #0a140a;
+    background-image: radial-gradient(circle at 15% 30%, #0f291a 0%, #050a06 100%);
+    color: #d0f0d0;
     line-height: 1.5;
     padding: 20px;
     min-height: 100vh;
@@ -18,32 +17,31 @@ body {
 .container {
     max-width: 1100px;
     margin: 0 auto;
-    background: #1e1e1e;
+    background: #0f2418;
     border-radius: 20px;
-    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6);
     overflow: hidden;
-    border: 1px solid #2c2c2c;
+    border: 1px solid #1a3d2a;
 }
-
 
 .header {
-    background: #252525;
+    background: #14291c;
     padding: 25px 30px;
-    border-bottom: 1px solid #3a3a3a;
+    border-bottom: 1px solid #1f4d35;
 }
 .header h1 {
-    color: #d99e4c;
+    color: #50e3c2;
     font-size: 2rem;
     margin-bottom: 5px;
     letter-spacing: -0.5px;
 }
 .header p {
-    color: #a0a0a0;
+    color: #8ab8a0;
 }
 
 h1:not(.header h1) {
-    color: #d99e4c;
-    border-bottom: 2px solid #b87333;
+    color: #50e3c2;
+    border-bottom: 2px solid #2ecc71;
     padding-bottom: 12px;
     margin: 0 30px 20px 30px;
     font-size: 1.8rem;
@@ -61,7 +59,7 @@ h1:not(.header h1) {
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #b8b8b8;
+    color: #a8d5ba;
 }
 .form-group input[type="text"],
 .form-group input[type="tel"],
@@ -71,20 +69,20 @@ h1:not(.header h1) {
 .form-group select {
     width: 100%;
     padding: 12px 15px;
-    background: #2a2a2a;
-    border: 1px solid #444;
+    background: #0d1f12;
+    border: 1px solid #2a5a3d;
     border-radius: 12px;
     font-size: 1rem;
-    color: #eee;
+    color: #e8fff0;
     transition: all 0.2s;
 }
 .form-group input:focus,
 .form-group textarea:focus,
 .form-group select:focus {
-    border-color: #b87333;
+    border-color: #2ecc71;
     outline: none;
-    box-shadow: 0 0 0 2px rgba(184, 115, 51, 0.3);
-    background: #2f2f2f;
+    box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.35);
+    background: #102917;
 }
 .radio-group {
     display: flex;
@@ -99,7 +97,7 @@ h1:not(.header h1) {
     cursor: pointer;
 }
 .radio-group input {
-    accent-color: #b87333;
+    accent-color: #2ecc71;
     width: 16px;
     height: 16px;
 }
@@ -110,12 +108,12 @@ h1:not(.header h1) {
     cursor: pointer;
 }
 .checkbox input {
-    accent-color: #b87333;
+    accent-color: #2ecc71;
     width: 18px;
     height: 18px;
 }
 button, input[type="submit"] {
-    background: #b87333;
+    background: #27ae60;
     color: white;
     border: none;
     padding: 12px 28px;
@@ -128,28 +126,27 @@ button, input[type="submit"] {
     margin-top: 10px;
 }
 button:hover, input[type="submit"]:hover {
-    background: #9e5e28;
+    background: #219150;
     transform: translateY(-1px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
 }
 
-
 .success, .success-message {
-    background: #2c5f2d;
-    color: #e6f7e6;
+    background: #1b4d3e;
+    color: #e0f9ec;
     padding: 14px;
     border-radius: 12px;
     margin-bottom: 25px;
     text-align: center;
-    border-left: 4px solid #97bc62;
+    border-left: 4px solid #50e3c2;
 }
 .errors, .error-message, .field-error {
-    color: #e6a177;
+    color: #ff9b85;
     font-size: 0.85rem;
     margin-top: 5px;
 }
 .errors {
-    background: #2a1f1a;
+    background: #1a120f;
     padding: 15px;
     border-radius: 12px;
     margin-bottom: 20px;
@@ -161,8 +158,8 @@ button:hover, input[type="submit"]:hover {
     display: block;
 }
 input.error, select.error, textarea.error, .radio-group input.error {
-    border: 2px solid #e67e22 !important;
-    background: #2c241f;
+    border: 2px solid #ff6b6b !important;
+    background: #2c1f1f;
 }
 
 /* Таблица для view.php */
@@ -170,27 +167,25 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
-    background: #1e1e1e;
+    background: #0f2418;
 }
 th, td {
-    border: 1px solid #3a3a3a;
+    border: 1px solid #1f4d35;
     padding: 12px;
     text-align: left;
     vertical-align: top;
 }
 th {
-    background: #2c2c2c;
-    color: #d99e4c;
+    background: #1a3d2a;
+    color: #50e3c2;
 }
 tr:hover td {
-    background: #262626;
+    background: #153322;
 }
-
-
 
 /* Ссылки внутри текста */
 a {
-    color: #d99e4c;
+    color: #50e3c2;
     text-decoration: none;
 }
 a:hover {
@@ -199,11 +194,11 @@ a:hover {
 
 /* Дополнительные элементы (код, подписи) */
 code {
-    background: #2a2a2a;
+    background: #0d1f12;
     padding: 2px 6px;
     border-radius: 6px;
     font-family: monospace;
-    color: #e6a177;
+    color: #7dd9a8;
 }
 .screenshot {
     text-align: center;
@@ -212,31 +207,29 @@ code {
 .screenshot img {
     max-width: 100%;
     border-radius: 12px;
-    border: 1px solid #444;
+    border: 1px solid #2a5a3d;
 }
 .caption {
     font-style: italic;
     font-size: 0.85rem;
-    color: #aaa;
+    color: #8ab8a0;
     margin-top: 6px;
 }
-
-
 
 /* Кнопки навигации и возврата */
 .nav-buttons, .back-link {
     margin: 30px 0 20px;
     text-align: center;
-    border-top: 1px solid #2c2c2c;
+    border-top: 1px solid #1a3d2a;
     padding-top: 25px;
 }
 .nav-buttons a, .back-link a {
     display: inline-block;
-    background: #b87333;        /* медный фон, как у кнопки Submit */
-    color: white;               /* белый текст */
+    background: #27ae60;
+    color: white;
     text-decoration: none;
     padding: 10px 22px;
-    border-radius: 30px;        /* скругление как у кнопки */
+    border-radius: 30px;
     font-weight: 600;
     margin: 0 10px;
     transition: all 0.2s;
@@ -244,33 +237,30 @@ code {
     cursor: pointer;
 }
 .nav-buttons a:hover, .back-link a:hover {
-    background: #9e5e28;        /* более тёмный оттенок при наведении */
+    background: #219150;
     transform: translateY(-1px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
 }
-
-
 
 .auth-hint {
     text-align: center;
     margin-top: 20px;
-    color: #888;
+    color: #6d8f7a;
     font-size: 0.85rem;
 }
 
-.subtitle{
-     text-align: center;
+.subtitle {
+    text-align: center;
 }
 
-
 table td:nth-child(8) {
-    white-space: nowrap;      
-    min-width: 160px;         
-    text-align: center;       
-    padding: 12px 8px;        
+    white-space: nowrap;
+    min-width: 160px;
+    text-align: center;
+    padding: 12px 8px;
 }
 
 table td:nth-child(8) a {
-    font-size: 0.95rem;      
+    font-size: 0.95rem;
     margin: 0 4px;
 }
